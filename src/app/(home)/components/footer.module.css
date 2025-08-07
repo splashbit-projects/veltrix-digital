@@ -1,0 +1,5 @@
+.footer {
+  background:
+    linear-gradient(0deg, rgba(0, 0, 0, 0.4) 0%, rgba(0, 0, 0, 0.4) 100%),
+    url('/geom.jpg') lightgray 0px -423px / 100% 229.755% no-repeat;
+}
